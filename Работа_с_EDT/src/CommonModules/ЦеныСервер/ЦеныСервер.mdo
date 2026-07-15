@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a0f156b9-2aac-47d8-b89e-02c282411b7a">
+  <name>ЦеныСервер</name>
+  <synonym>
+    <key>ru</key>
+    <value>Цены сервер</value>
+  </synonym>
+  <server>true</server>
+</mdclass:CommonModule>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0dc1ee1c-e957-44e4-8366-59df00d04e4b">
+  <producedTypes>
+    <selectionType typeId="89cdbb45-648b-4a34-b7cc-0e303bde2c73" valueTypeId="74008967-015b-44f1-9dd1-dc39b5a1f130"/>
+    <listType typeId="7d755535-b5d9-429b-8edc-f0f9534eb1d6" valueTypeId="ffac8838-5795-470c-9169-1d6e81b74e70"/>
+    <managerType typeId="2870b762-956c-4b6b-b43c-669115d93ea2" valueTypeId="6e4ce0a1-76ee-458c-9422-b290735e9eb2"/>
+    <recordSetType typeId="8be94015-cd08-440a-a9c6-ee689665bbd7" valueTypeId="cc806f21-424e-4626-ab50-cad77828c46e"/>
+    <recordKeyType typeId="e7646671-f3f5-4ef5-985d-069f4cff510c" valueTypeId="ec1b2bcf-0206-42d6-a2cf-6ce0a77bd53b"/>
+    <recordType typeId="41628aa7-47d5-4b4f-8183-056afdd17c40" valueTypeId="a54b4c89-82a9-4f9e-bdc5-6c0fe40bcc43"/>
+  </producedTypes>
+  <name>Доходы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Доходы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <registerType>Turnovers</registerType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="333e9a9f-fe98-4103-8ac9-548b8613b88a">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>DefinedType.Сумма</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <resources uuid="6bd292a0-041a-48e2-8831-77a165683d59">
+    <name>Количество</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество</value>
+    </synonym>
+    <type>
+      <types>DefinedType.Количество</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="64e1d67d-2178-49c9-b160-c78f9d05e46b">
+    <name>Номенклатура</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номенклатура</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Номенклатура</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fde49a45-90ca-4260-858a-554f2df8de1a">
+  <producedTypes>
+    <managerType typeId="b96f7e5b-1d00-4e06-a0f9-86db6cb2cc99" valueTypeId="fa51e33e-9086-49ac-a404-3bf729cec026"/>
+    <valueManagerType typeId="08de41e1-3fda-4525-b355-226378309d1b" valueTypeId="cd3edb57-f9f6-4947-ae24-1a0a1660ff02"/>
+    <valueKeyType typeId="19e444dc-41c6-4a8f-96bc-c102289b40d9" valueTypeId="b447709f-400f-4de1-bf74-0fe9118a518f"/>
+  </producedTypes>
+  <name>ВестиРасчетЗарплаты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Вести расчет зарплаты</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

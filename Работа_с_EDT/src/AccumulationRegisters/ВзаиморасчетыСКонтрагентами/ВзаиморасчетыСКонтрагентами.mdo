@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0f05cf29-8d64-432d-b069-0fe7904b7224">
+  <producedTypes>
+    <selectionType typeId="5e5102e8-c85d-4f68-bfdb-65431f65443d" valueTypeId="2f090e77-9623-4da9-bb7f-2bc2e74f9375"/>
+    <listType typeId="6dae8e78-f6a9-4b6f-8421-656c4e1cffdb" valueTypeId="1af4acac-b116-436b-9045-883141d50d3c"/>
+    <managerType typeId="1b295c28-9619-4a14-bc3b-9332727c14f2" valueTypeId="2aff4492-4266-4c5a-8350-54c13eb54a5c"/>
+    <recordSetType typeId="dbf62fab-7fd6-4ae9-a83f-628c71a4e055" valueTypeId="4843ca4d-03b8-42a7-91d2-616f21dc0e7c"/>
+    <recordKeyType typeId="425f50d7-fd39-43a8-ba6f-bad5566a84f3" valueTypeId="3e26c53e-8c27-4111-abeb-4de060f1344c"/>
+    <recordType typeId="241de64e-d464-4963-b700-2a1bcedc8357" valueTypeId="03d5d293-9152-42b0-a7fa-8c585bcef961"/>
+  </producedTypes>
+  <name>ВзаиморасчетыСКонтрагентами</name>
+  <synonym>
+    <key>ru</key>
+    <value>Взаиморасчеты с контрагентами</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="5392d1b3-4e8a-4031-82c4-1bb7a7b47a6c">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>DefinedType.Сумма</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="23e0d6cc-045d-4bc4-9728-574dcd71aee3">
+    <name>Контрагент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Контрагент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Контрагенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

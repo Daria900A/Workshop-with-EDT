@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7feb5f79-f516-4416-a4fd-9f542343dadc">
+  <producedTypes>
+    <objectType typeId="fbf92ef0-281b-44f5-82e2-6b950c619bdf" valueTypeId="e4f25510-c6e1-4e9d-9f5e-8e1fe9e45cfc"/>
+    <refType typeId="6d5b6928-48b2-4267-9382-4ed240a576ce" valueTypeId="ab17cb31-4f6f-4ac5-85c6-745f803c41b3"/>
+    <selectionType typeId="ba13a2d5-fa37-4468-95db-ed927c65fb8f" valueTypeId="5da4cb49-77a7-4607-8c8c-3ad081df6b24"/>
+    <listType typeId="4a2db323-b8cf-4c2c-9b75-b172efb534a8" valueTypeId="b150c478-753b-4417-abda-9c8f64b5c598"/>
+    <managerType typeId="da93d379-dee0-4c8e-8801-92c981c7cdf8" valueTypeId="157a3bc6-90ed-41b2-9cbb-5bce311faeb3"/>
+  </producedTypes>
+  <name>УстановкаЦен</name>
+  <synonym>
+    <key>ru</key>
+    <value>Установка цен</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.УстановкаЦен.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.УстановкаЦен.Form.ФормаДокумента</defaultObjectForm>
+  <registerRecords>InformationRegister.Цены</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="15a36616-9f04-47d8-b963-e26303bc5dca">
+    <name>Ответственный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ответственный</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="540fe46f-66fe-43a3-9b83-f9b5dfbb5be7">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <tabularSections uuid="8f3e8b26-b23f-4345-9f34-edd18418df67">
+    <producedTypes>
+      <objectType typeId="5f6a7011-9ce6-4a33-a318-27b19fb4aeda" valueTypeId="6462590d-ee10-48cf-a49c-c2c55ee3f333"/>
+      <rowType typeId="16356f80-abc6-46b5-bbeb-bd175cc6308f" valueTypeId="7e74ac5e-8899-471a-a4b5-bd946c7f43a8"/>
+    </producedTypes>
+    <name>Цены</name>
+    <synonym>
+      <key>ru</key>
+      <value>Цены</value>
+    </synonym>
+    <attributes uuid="09aa2e7b-a32f-4bbb-88fa-30116e03147d">
+      <name>Номенклатура</name>
+      <synonym>
+        <key>ru</key>
+        <value>Номенклатура</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Номенклатура</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="32e93759-fdea-46ec-b47f-39a8e29b1a7b">
+      <name>Цена</name>
+      <synonym>
+        <key>ru</key>
+        <value>Цена</value>
+      </synonym>
+      <type>
+        <types>DefinedType.Денежный</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <lineNumberLength>9</lineNumberLength>
+  </tabularSections>
+</mdclass:Document>

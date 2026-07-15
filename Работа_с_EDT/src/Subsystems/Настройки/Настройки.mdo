@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="aeb20498-5519-4b33-ba2e-f267284e649c">
+  <name>Настройки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройки</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <picture xsi:type="core:PictureRef">
+    <picture>CommonPicture.Настройки</picture>
+  </picture>
+  <content>Constant.ВестиРасчетЗарплаты</content>
+  <content>CommonForm.НастройкаПрограммы</content>
+  <content>CommonCommand.НастройкаПрограммы</content>
+  <content>Enum.Пол</content>
+  <content>Catalog.Сотрудники</content>
+  <content>Catalog.Контрагенты</content>
+  <content>Enum.ТипыНоменклатуры</content>
+  <content>Enum.СтавкиНДС</content>
+  <content>Enum.ЮридическоеФизическоеЛицо</content>
+  <content>Catalog.НоменклатурныеГруппы</content>
+  <content>Catalog.Номенклатура</content>
+  <content>Document.УстановкаЦен</content>
+  <content>InformationRegister.Цены</content>
+  <content>InformationRegister.Скидки</content>
+  <content>DocumentJournal.ЦеныИСкидки</content>
+  <content>CommonPicture.Настройки</content>
+  <content>Document.УстановкаСкидок</content>
+  <content>Catalog.Прроизводители</content>
+</mdclass:Subsystem>

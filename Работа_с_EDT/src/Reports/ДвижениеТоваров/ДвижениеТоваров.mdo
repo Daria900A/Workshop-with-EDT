@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2b64ca4d-a63f-4691-9246-77556699b842">
+  <producedTypes>
+    <objectType typeId="9a18a0f7-5fcf-4b8d-a6d4-f6ff8521007e" valueTypeId="1dc78b45-a33e-4f45-8c98-cf4b8ad5e57e"/>
+    <managerType typeId="c0aa2221-3d3b-4cf6-b668-eeed4691c850" valueTypeId="d774be35-628d-4451-b003-42ddc0d45401"/>
+  </producedTypes>
+  <name>ДвижениеТоваров</name>
+  <synonym>
+    <key>ru</key>
+    <value>Движение товаров</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ДвижениеТоваров.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="839d5c91-974e-429e-b467-2a0c22846636">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

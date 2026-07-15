@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6815fff0-c944-4609-911c-a36ae7c6d24d">
+  <producedTypes>
+    <selectionType typeId="6cbddc13-b652-44f2-8d6a-e9d4d5cc7901" valueTypeId="a384ce7d-97f9-40f6-b778-09941b71450d"/>
+    <listType typeId="82d847f5-cc8d-4833-8376-1583193ad164" valueTypeId="55daaea9-91ae-4699-bb96-7f957bd554bf"/>
+    <managerType typeId="805a7228-9a78-4cf7-a220-96ee8437fc20" valueTypeId="aff8fadf-7dec-4a85-81c4-9ea41d0dda70"/>
+    <recordSetType typeId="518c5651-fe0a-4549-b128-6daa3008319c" valueTypeId="554a2df1-b467-43fb-9f23-d6348b748b96"/>
+    <recordKeyType typeId="0405c32d-caf7-4431-8aac-1385d2671356" valueTypeId="dbbe8a6c-e6e3-4e31-8b4b-8a9b3318cc23"/>
+    <recordType typeId="4dedbe05-cfa9-4b76-a5f9-1f79c68260a5" valueTypeId="386fdca3-ef52-410e-82fe-1aec5bb1fc88"/>
+  </producedTypes>
+  <name>Расходы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Расходы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <registerType>Turnovers</registerType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="14e90c6d-3c34-4272-97d0-1acca6246cdb">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>DefinedType.Сумма</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="fd2abc50-12fd-4973-aaee-5354562d3ffe">
+    <name>Номенклатура</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номенклатура</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Номенклатура</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

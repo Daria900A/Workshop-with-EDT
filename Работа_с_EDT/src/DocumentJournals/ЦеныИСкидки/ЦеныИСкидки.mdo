@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DocumentJournal xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e85b22e8-d69b-46cf-9e36-549fe8073184">
+  <producedTypes>
+    <selectionType typeId="61e916cc-4dde-4017-a46b-6f32f465b8bc" valueTypeId="1aa103df-0b64-4c43-b831-55f5f8e7f44e"/>
+    <listType typeId="655a095d-20ba-4a52-b63e-efbd85010e28" valueTypeId="7e06fa40-b831-42d8-b348-3a490f9a3fbe"/>
+    <managerType typeId="b9eb1fc0-c991-4aaf-a8c9-bb6998835838" valueTypeId="ce6acd8e-775f-4f48-973c-d6b602a1cdb5"/>
+  </producedTypes>
+  <name>ЦеныИСкидки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Цены и скидки</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <registeredDocuments>Document.УстановкаЦен</registeredDocuments>
+  <registeredDocuments>Document.УстановкаСкидок</registeredDocuments>
+  <columns uuid="e4039093-8860-4a69-8baf-c5fcbec31d33">
+    <name>Ответственный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ответственный</value>
+    </synonym>
+    <references>Document.УстановкаЦен.Attribute.Ответственный</references>
+    <references>Document.УстановкаСкидок.Attribute.Ответственный</references>
+  </columns>
+</mdclass:DocumentJournal>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3f377ae1-6c13-4410-94ff-488f9385b1d3">
+  <producedTypes>
+    <selectionType typeId="20f904b1-8cca-4219-adef-c2f3635ddc1c" valueTypeId="91cde758-680b-4708-ba79-4c8aeaad749f"/>
+    <listType typeId="cccb26a2-dcf0-42c6-bcf7-36cb647550a7" valueTypeId="d9e825b0-217b-4386-9580-c952edcc7912"/>
+    <managerType typeId="a5f19cb0-0590-4018-a967-e41443335e38" valueTypeId="907ecd1e-bab0-4cbd-b044-ccf8680c59c7"/>
+    <recordSetType typeId="43541ca1-7bba-44e1-a6c8-b69efdbe0883" valueTypeId="61e2baa2-07e7-47ba-ac33-3bab0413a871"/>
+    <recordKeyType typeId="a027d5ee-113f-4f1d-8e19-118bea754530" valueTypeId="52bcaf9a-e67f-4645-b09d-99f01d2d0a54"/>
+    <recordType typeId="c7c5c426-4c0c-4654-8d0f-cba3849e3088" valueTypeId="6f49c920-65eb-484e-aeb2-2b2b63a9380a"/>
+    <recordManagerType typeId="7329c195-9841-48fa-a576-ff80e759500f" valueTypeId="377fc2fa-7149-4831-8607-7d670637da47"/>
+  </producedTypes>
+  <name>Скидки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Скидки</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>RecorderPosition</informationRegisterPeriodicity>
+  <writeMode>RecorderSubordinate</writeMode>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="c9bffe4f-c3b0-4ff5-ac9f-092909f97fec">
+    <name>Скидка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Скидка</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:NumberValue">
+      <value>0</value>
+    </fillValue>
+  </resources>
+  <dimensions uuid="94cbf54b-8a3e-4626-b993-13af0c6910ed">
+    <name>Номенклатура</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номенклатура</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Номенклатура</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="1d325f21-62b1-4718-98d8-e6e8507c1cbe">
+    <name>НоменклатурнаяГруппа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номенклатурная группа</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.НоменклатурныеГруппы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

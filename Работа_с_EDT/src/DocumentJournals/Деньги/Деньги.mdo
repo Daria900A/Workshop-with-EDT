@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DocumentJournal xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="df461918-e9e6-430c-9309-bbaaac8c7fcd">
+  <producedTypes>
+    <selectionType typeId="9b010746-c4bf-4e12-944f-0b6970230c6d" valueTypeId="70a3cdb1-839b-4b89-b810-3c950c2ab43e"/>
+    <listType typeId="bed730f3-9541-408e-aff8-648c602f7cad" valueTypeId="6297776a-084e-408f-99a0-72f59b11e642"/>
+    <managerType typeId="f4fa82ef-d574-4d01-912b-0d68d66c7210" valueTypeId="8e5629d5-9c3f-4c0f-a1b4-c6b4ac8f363f"/>
+  </producedTypes>
+  <name>Деньги</name>
+  <synonym>
+    <key>ru</key>
+    <value>Деньги</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <registeredDocuments>Document.ПоступлениеДенежныхСредств</registeredDocuments>
+  <registeredDocuments>Document.СписаниеДенежныхСредств</registeredDocuments>
+  <columns uuid="4687435a-50f5-4d2f-8730-a178d3bcf9a3">
+    <name>Контрагент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Контрагент</value>
+    </synonym>
+    <references>Document.ПоступлениеДенежныхСредств.Attribute.Плательщик</references>
+    <references>Document.СписаниеДенежныхСредств.Attribute.Получатель</references>
+  </columns>
+  <columns uuid="3f94b37d-8135-48f3-af39-3b376b5f815c">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <references>Document.СписаниеДенежныхСредств.Attribute.Сумма</references>
+    <references>Document.ПоступлениеДенежныхСредств.Attribute.Сумма</references>
+  </columns>
+  <columns uuid="d850bac9-e3da-47a3-9284-5a9291bc69cd">
+    <name>Ответственный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ответственный</value>
+    </synonym>
+    <references>Document.ПоступлениеДенежныхСредств.Attribute.Ответственный</references>
+    <references>Document.СписаниеДенежныхСредств.Attribute.Ответственный</references>
+  </columns>
+</mdclass:DocumentJournal>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="398afcdf-53b5-4845-a9b4-ac3098640fb2">
+  <producedTypes>
+    <containerType typeId="7e76d89e-179a-4ea8-96ee-d7e5bdb9b70c" valueTypeId="d005a994-f168-4838-8555-317a389984b8"/>
+  </producedTypes>
+  <name>Сумма</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сумма</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>15</precision>
+      <scale>2</scale>
+    </numberQualifiers>
+  </type>
+</mdclass:DefinedType>

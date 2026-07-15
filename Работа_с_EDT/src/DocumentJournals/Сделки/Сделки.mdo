@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DocumentJournal xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1bcca08c-7ca8-4c18-a9df-9261b25fc627">
+  <producedTypes>
+    <selectionType typeId="c6d02c3e-edae-469d-b071-00f483d83433" valueTypeId="e6af590c-8fb6-4f0e-bdcf-d720ac5a84bf"/>
+    <listType typeId="564d7d65-f3d0-453c-b216-cb6f1b209838" valueTypeId="6c61fac3-6c74-4c46-8d8a-590c94def885"/>
+    <managerType typeId="9ac22d0f-ac06-4bf6-96fd-dcaee00e2ddb" valueTypeId="df44a59d-46a9-4fb6-b227-71e49266bd08"/>
+  </producedTypes>
+  <name>Сделки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сделки</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <registeredDocuments>Document.РеализацияТоваровИУслуг</registeredDocuments>
+  <registeredDocuments>Document.ПоступлениеТоваровИУслуг</registeredDocuments>
+  <columns uuid="29d04e57-a3c0-4ee4-a1ae-67709405a9c0">
+    <name>Контрагент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Контрагент</value>
+    </synonym>
+    <references>Document.РеализацияТоваровИУслуг.Attribute.Покупатель</references>
+    <references>Document.ПоступлениеТоваровИУслуг.Attribute.Поставщик</references>
+  </columns>
+  <columns uuid="de12e762-7589-4b95-9ce6-854f821adb3f">
+    <name>Ответственный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ответственный</value>
+    </synonym>
+    <references>Document.ПоступлениеТоваровИУслуг.Attribute.Ответственный</references>
+    <references>Document.РеализацияТоваровИУслуг.Attribute.Ответственный</references>
+  </columns>
+  <columns uuid="9db45171-bf2e-4202-8ab9-ceda3c5e9a32">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <references>Document.ПоступлениеТоваровИУслуг.Attribute.Сумма</references>
+    <references>Document.РеализацияТоваровИУслуг.Attribute.Сумма</references>
+  </columns>
+</mdclass:DocumentJournal>
