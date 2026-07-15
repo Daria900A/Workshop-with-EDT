@@ -68,7 +68,8 @@
   <catalogs>Catalog.Сотрудники</catalogs>
   <catalogs>Catalog.НоменклатурныеГруппы</catalogs>
   <catalogs>Catalog.Номенклатура</catalogs>
-  <catalogs>Catalog.Прроизводители</catalogs>
+  <catalogs>Catalog.Производители</catalogs>
+  <catalogs>Catalog.Подразделения</catalogs>
   <documents>Document.УстановкаЦен</documents>
   <documents>Document.УстановкаСкидок</documents>
   <documents>Document.ПоступлениеТоваровИУслуг</documents>

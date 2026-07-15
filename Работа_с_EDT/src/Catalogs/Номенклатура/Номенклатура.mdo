@@ -161,7 +161,7 @@
       <value>Производитель</value>
     </synonym>
     <type>
-      <types>CatalogRef.Прроизводители</types>
+      <types>CatalogRef.Производители</types>
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>

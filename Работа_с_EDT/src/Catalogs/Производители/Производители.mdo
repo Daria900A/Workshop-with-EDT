@@ -7,14 +7,14 @@
     <listType typeId="abc758a1-dca1-4b15-a482-68347db61cd5" valueTypeId="c314f125-80b9-493c-b91b-afdb82b4c293"/>
     <managerType typeId="62b8e2df-84d2-4227-856e-82dae9c45e99" valueTypeId="e5c2a95e-f161-4041-b0be-c5da19f81897"/>
   </producedTypes>
-  <name>Прроизводители</name>
+  <name>Производители</name>
   <synonym>
     <key>ru</key>
-    <value>Прроизводители</value>
+    <value>Производители</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
-  <inputByString>Catalog.Прроизводители.StandardAttribute.Description</inputByString>
-  <inputByString>Catalog.Прроизводители.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Производители.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Производители.StandardAttribute.Code</inputByString>
   <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
   <createOnInput>Use</createOnInput>
   <dataLockControlMode>Managed</dataLockControlMode>
